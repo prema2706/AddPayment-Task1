@@ -1,0 +1,26 @@
+[
+     {
+       "id": 1,
+       "billNo": "PR-123",
+       "date": "14-02-2026",
+       "billAmount": 8379,
+       "outstanding": 8379,
+       "vendor": "VEL HARDWARES"
+     },
+     {
+       "id": 2,
+       "billNo": "PR-124",
+       "date": "15-02-2026",
+       "billAmount": 1340,
+       "outstanding": 1340,
+       "vendor": "VEL HARDWARES"
+     },
+     {
+       "id": 3,
+       "billNo": "PR-125",
+       "date": "17-02-2026",
+       "billAmount": 1279,
+       "outstanding": 1279,
+       "vendor": "VEL HARDWARES"
+     }
+   ]
